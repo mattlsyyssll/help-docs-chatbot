@@ -1,0 +1,152 @@
+[
+  {
+    "question": "How many days ahead do desk bookings open?",
+    "expected_phrase": "14 days ahead",
+    "page": "booking-window.md"
+  },
+  {
+    "question": "What is the free cancellation cutoff?",
+    "expected_phrase": "2 hours before",
+    "page": "cancellations.md"
+  },
+  {
+    "question": "How many guest passes can I issue per month?",
+    "expected_phrase": "3 guest passes",
+    "page": "guest-passes.md"
+  },
+  {
+    "question": "What file format do invoice downloads use?",
+    "expected_phrase": "PDF files",
+    "page": "invoices.md"
+  },
+  {
+    "question": "When does day locker access expire?",
+    "expected_phrase": "ends at midnight",
+    "page": "lockers.md"
+  },
+  {
+    "question": "How long before a waitlist offer expires?",
+    "expected_phrase": "30 minutes",
+    "page": "waitlist.md"
+  },
+  {
+    "question": "What is the desk check-in grace period?",
+    "expected_phrase": "15 minutes",
+    "page": "check-in.md"
+  },
+  {
+    "question": "When do door access codes activate?",
+    "expected_phrase": "10 minutes before",
+    "page": "access-codes.md"
+  },
+  {
+    "question": "How long do unused booking credits roll over?",
+    "expected_phrase": "one billing cycle",
+    "page": "booking-credits.md"
+  },
+  {
+    "question": "How many people does the largest meeting room seat?",
+    "expected_phrase": "12 people",
+    "page": "room-capacity.md"
+  },
+  {
+    "question": "What is the quiet room time limit?",
+    "expected_phrase": "45 minutes",
+    "page": "quiet-rooms.md"
+  },
+  {
+    "question": "When does an email confirmation link expire?",
+    "expected_phrase": "24 hours",
+    "page": "account-email.md"
+  },
+  {
+    "question": "When are payment receipts emailed?",
+    "expected_phrase": "as soon as the charge clears",
+    "page": "receipts.md"
+  },
+  {
+    "question": "Which team role can change the payment method?",
+    "expected_phrase": "Only the team owner",
+    "page": "team-roles.md"
+  },
+  {
+    "question": "When is the booking reminder sent?",
+    "expected_phrase": "1 hour before",
+    "page": "notifications.md"
+  },
+  {
+    "question": "How many black-and-white pages does a booking include?",
+    "expected_phrase": "10 black-and-white pages",
+    "page": "printing.md"
+  },
+  {
+    "question": "Where is the guest Wi-Fi passphrase?",
+    "expected_phrase": "printed on the room placard",
+    "page": "wifi.md"
+  },
+  {
+    "question": "How long does a payment refund usually take?",
+    "expected_phrase": "5 business days",
+    "page": "refunds.md"
+  },
+  {
+    "question": "When do team invitations expire?",
+    "expected_phrase": "7 days",
+    "page": "team-invites.md"
+  },
+  {
+    "question": "What format does the reservation history export use?",
+    "expected_phrase": "CSV file",
+    "page": "data-export.md"
+  },
+  {
+    "question": "Can I book a desk at an airport lounge?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Do guest passes include parking?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Can I pay my invoice with store credit?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Are lockers insured against theft?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Can I forward a waitlist offer to another member?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "How many quiet rooms have video conferencing equipment?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Do email confirmations support hardware security keys?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "How much does colour printing cost?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "What upload speed does the guest Wi-Fi provide?",
+    "expected_phrase": null,
+    "page": null
+  },
+  {
+    "question": "Does the reservation history export include deleted accounts?",
+    "expected_phrase": null,
+    "page": null
+  }
+]

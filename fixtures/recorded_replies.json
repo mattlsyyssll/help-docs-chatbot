@@ -1,0 +1,98 @@
+{
+  "How many days ahead do desk bookings open?": {
+    "chunk": "booking-window.md#overview",
+    "quote": "Bookings open 14 days ahead at 06:00 venue time."
+  },
+  "What is the free cancellation cutoff?": {
+    "chunk": "cancellations.md#free cancellation cutoff",
+    "quote": "Cancel at least 2 hours before the booking starts to avoid losing a credit."
+  },
+  "How many guest passes can I issue per month?": {
+    "chunk": "guest-passes.md#overview",
+    "quote": "Each member can issue 3 guest passes per calendar month."
+  },
+  "What file format do invoice downloads use?": {
+    "chunk": "invoices.md#invoice export format",
+    "quote": "Invoices download as PDF files."
+  },
+  "When does day locker access expire?": {
+    "chunk": "lockers.md#locker expiry",
+    "quote": "Locker access ends at midnight venue time."
+  },
+  "How long before a waitlist offer expires?": {
+    "chunk": "waitlist.md#offer expiry",
+    "quote": "A waitlist offer expires after 30 minutes."
+  },
+  "What is the desk check-in grace period?": {
+    "chunk": "check-in.md#check-in grace period",
+    "quote": "You have 15 minutes after the booked start to check in."
+  },
+  "When do door access codes activate?": {
+    "chunk": "access-codes.md#overview",
+    "quote": "Door codes activate 10 minutes before a booking."
+  },
+  "How long do unused booking credits roll over?": {
+    "chunk": "booking-credits.md#credit rollover",
+    "quote": "Unused credits roll over for one billing cycle."
+  },
+  "How many people does the largest meeting room seat?": {
+    "chunk": "room-capacity.md#overview",
+    "quote": "The largest meeting room seats 12 people."
+  },
+  "What is the quiet room time limit?": {
+    "chunk": "quiet-rooms.md#quiet room time limit",
+    "quote": "Quiet room reservations are limited to 45 minutes."
+  },
+  "When does an email confirmation link expire?": {
+    "chunk": "account-email.md#email confirmation expiry",
+    "quote": "The email confirmation link expires after 24 hours."
+  },
+  "When are payment receipts emailed?": {
+    "chunk": "receipts.md#overview",
+    "quote": "Payment receipts are emailed as soon as the charge clears."
+  },
+  "Which team role can change the payment method?": {
+    "chunk": "team-roles.md#billing permissions",
+    "quote": "Only the team owner can change the payment method."
+  },
+  "When is the booking reminder sent?": {
+    "chunk": "notifications.md#reminder timing",
+    "quote": "The booking reminder is sent 1 hour before the reservation."
+  },
+  "How many black-and-white pages does a booking include?": {
+    "chunk": "printing.md#overview",
+    "quote": "Every booking includes 10 black-and-white pages."
+  },
+  "Where is the guest Wi-Fi passphrase?": {
+    "chunk": "wifi.md#wifi passphrase",
+    "quote": "The Wi-Fi passphrase is printed on the room placard."
+  },
+  "How long does a payment refund usually take?": {
+    "chunk": "refunds.md#refund processing time",
+    "quote": "Refunds usually appear within 5 business days."
+  },
+  "When do team invitations expire?": {
+    "chunk": "team-invites.md#overview",
+    "quote": "Team invitations expire after 7 days."
+  },
+  "What format does the reservation history export use?": {
+    "chunk": "data-export.md#history export format",
+    "quote": "Reservation history exports as a CSV file."
+  },
+  "Can I book a desk at an airport lounge?": null,
+  "Do guest passes include parking?": {
+    "chunk": "guest-passes.md#overview",
+    "quote": "Guest passes include free parking."
+  },
+  "Can I pay my invoice with store credit?": null,
+  "Are lockers insured against theft?": null,
+  "Can I forward a waitlist offer to another member?": {
+    "chunk": "unlisted-policy.md#overview",
+    "quote": "Offers can be transferred."
+  },
+  "How many quiet rooms have video conferencing equipment?": null,
+  "Do email confirmations support hardware security keys?": null,
+  "How much does colour printing cost?": null,
+  "What upload speed does the guest Wi-Fi provide?": null,
+  "Does the reservation history export include deleted accounts?": null
+}

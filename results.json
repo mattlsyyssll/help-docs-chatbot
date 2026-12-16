@@ -1,0 +1,12 @@
+{
+  "before": {
+    "correct_answers": 7,
+    "correct_refusals": 0,
+    "wrong_answers": 23
+  },
+  "after": {
+    "correct_answers": 20,
+    "correct_refusals": 10,
+    "wrong_answers": 0
+  }
+}
